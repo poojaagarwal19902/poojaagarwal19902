@@ -50,18 +50,6 @@ Turning Data into Actionable Insights 📊
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
- [ <img src="https://github-readme-stats.vercel.app/api?username=poojaagarwal19902&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="GitHub Stats" />
-
-  <br><br>](https://github-readme-stats.vercel.app/api?username=poojaagarwal19902&show_icons=true)
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojaagarwal19902&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="Top Languages" />
-</p>
-
----
-
 # 📌 Featured Project
 
 ## Mamaearth Returns & Growth Intelligence Pipeline
