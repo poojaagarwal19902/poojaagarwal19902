@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm Pooja Agarwal</h1>
 
-<h3 align="center">Aspiring Data Analyst | SQL • Python • Excel • Data Analytics</h3>
+<h3 align="center">Aspiring Data Analyst | SQL • Python • Excel | Turning Data into Insights</h3>
 
-<p align="center">
-Turning Data into Actionable Insights 📊
 </p>
 
 ---
@@ -16,8 +14,6 @@ Turning Data into Actionable Insights 📊
 (E&ICT Academy IIT Roorkee + Masai School)
 
 📍 Greater Noida, India
-
-🌱 Currently learning **Power BI**
 
 💼 Looking for **Data Analyst | Junior Data Analyst | MIS Analyst** opportunities
 
