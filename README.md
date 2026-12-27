@@ -72,18 +72,6 @@ https://github.com/poojaagarwal19902/mamaearth-returns-growth-intelligence-pipel
 
 ---
 
-# 📈 Currently Learning
-
-✅ Power BI
-
-✅ Advanced SQL
-
-✅ Dashboard Design
-
-✅ Statistics for Data Analytics
-
----
-
 # 🤝 Connect With Me
 
 <p>
